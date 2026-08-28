@@ -1,0 +1,20 @@
+PANDUAN MENJALANKAN APLIKASI
+
+pastikan terinstal pytho
+
+Langkah 1: Install Library (Persiapan Lingkungan)
+
+1.buka file apk_sampah_suara
+2.buka terminal
+3.salin dan jalankan perintah di bawah ini untuk mengunduh semua perlengkapan secara otomatis:
+  pip install -r requirements.txt
+4.tunggu beberapa saat sampai unduhan 100%
+
+langkah ke 2
+setelah selesai 
+
+1.buka terminal
+2.terus masukin yang dibawah ini :
+    python -m streamlit run apk_sampah_suara.pyp
+
+selesai
